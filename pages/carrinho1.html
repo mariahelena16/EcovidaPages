@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="css/style3.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <img class="logo" src="../img/logo.png" alt="Logo">
+      <div class="pesq">
+        <form action="/search" method="get" class="search-form">
+          <input type="search" name="q" placeholder="  ⌕" required>
+          
+        </form>
+      </div>
+    </div>
+    <nav class="nav">
+        <ul>
+            <li><a href="#"><img class="luz" src="/img/image.png" alt=""></a></li>
+            <li><a href="#"><img  class="carrinho" src="/img/carrinho.png" alt=""></a></li>
+            <li><a href="#"><img class="foto" src="/img/foto.png" alt=""></a></li>
+             <li><a href="#"><img class="foto" src="/img/sair.png" alt=""></a></li>
+        </ul>
+    </nav>
+</header>
+</div>
+<div class="cart-header">
+  <div>Produto</div>
+  <div>Preço un.</div>
+  <div>Preço Frete</div>
+  <div>Quant</div>
+  <div>Ações</div>
+</div>
+
+<div class="info">
+
+  <div class="col-img"><img src="/img/FRO.png" alt=""></div>
+  <div class="col-name"><h1>Espada de São Jorge</h1></div>
+  <div class="col-price">
+    <div class="preco">
+      <div class="price-unit">R$ 64,90</div>
+      <div class="price-frete">R$ 15,00</div>
+    
+    </div>
+  </div>
+  <div class="col-quant">
+    <div id="additem" data-product-id="espada-sao-jorge">
+      <button class="btnmais">+</button>
+      <div class="nmr">1</div>
+      <button class="btnmenos">-</button>
+        
+    </div>
+
+  </div>
+  <div class="col-actions"></div>
+  <div class="lixo"><img src="/img/Acoes.png" class="icone" ></div>
+</div>
+  <div class="total">
+  <div>Total</div>
+  <div class="valor">R$79,90</div>
+ <button class="btnpagamento">Ir para pagamento</button>
+</div>  
+<div class="rodape"></div>
+
+</body>
+<script src="../js/script.js"></script>
+</html>
